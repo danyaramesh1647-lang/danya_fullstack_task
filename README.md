@@ -2,7 +2,7 @@
 
 Welcome to my **SheBuilds Full Stack Development** task repository.
 
-This repository contains the tasks and mini-projects completed as part of the **SheBuilds Full Stack Development Program**, covering SDLC, HTML5, forms, JavaScript, ES6, React, Node.js, Express, MongoDB and basic web development.
+This repository contains the tasks and mini-projects completed as part of the **SheBuilds Full Stack Development Program**, covering SDLC, HTML5, forms, JavaScript, ES6, React, Node.js, Express, MongoDB, REST APIs and basic web development.
 
 ---
 
@@ -201,6 +201,30 @@ Replace and delete:
 
 ---
 
+### Module 7 — Task Management API (Milestone Project 3)
+
+#### 15. Task Management REST API
+
+A backend REST API built with **Node.js, Express.js and MongoDB (Mongoose)** to manage tasks. Data is stored in **MongoDB Atlas** and the API is deployed on **Render**. Full documentation is in the [Module 7 README](Module%207/README.md).
+
+**Features:**
+
+- Create, view, update and delete tasks (full CRUD)
+- Filter tasks by status and priority
+- Search tasks by title
+- Sort tasks by creation date or due date
+- Task summary with total, pending, in-progress and completed counts
+- Input validation and centralised error handling with proper HTTP status codes
+- Tested with Postman, with the exported collection included
+
+**Live API:**
+
+https://task-management-api-sn18.onrender.com/
+
+> The API runs on Render's free tier, so the first request after idle time may take 30 to 50 seconds.
+
+---
+
 ## Technologies Used
 
 - HTML5
@@ -215,6 +239,10 @@ Replace and delete:
 - Node.js
 - Express
 - MongoDB
+- Mongoose
+- MongoDB Atlas
+- Render
+- Postman
 - Git
 - GitHub
 - GitHub Pages
@@ -261,7 +289,15 @@ danya_fullstack_task/
 │   ├── package.json
 │   └── screenshots/
 │
-└── Module 6/
-    ├── mongodb_commands.js
-    └── screenshots/
+├── Module 6/
+│   ├── mongodb_commands.js
+│   └── screenshots/
+│
+└── Module 7/
+    ├── config/, controllers/, middleware/, models/, routes/
+    ├── postman/
+    ├── screenshots/
+    ├── server.js
+    ├── package.json
+    └── README.md
 ```
