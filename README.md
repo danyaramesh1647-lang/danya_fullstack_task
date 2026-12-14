@@ -2,7 +2,7 @@
 
 Welcome to my **SheBuilds Full Stack Development** task repository.
 
-This repository contains the tasks and mini-projects completed as part of the **SheBuilds Full Stack Development Program**, covering SDLC, HTML5, forms, JavaScript, ES6, React, and basic web development.
+This repository contains the tasks and mini-projects completed as part of the **SheBuilds Full Stack Development Program**, covering SDLC, HTML5, forms, JavaScript, ES6, React, Node.js, Express, MongoDB and basic web development.
 
 ---
 
@@ -138,6 +138,69 @@ https://danyaramesh1647-lang.github.io/danya_fullstack_task/Module%204/Task5/
 
 ---
 
+### Module 5 — Node.js & Express
+
+#### 13. Express Server
+
+A basic **Node.js and Express** server with routes, along with separate files for CRUD operations, authentication and middleware.
+
+**Routes in `server.js`:**
+
+- `GET /` returns "Welcome to Express Server!"
+- `GET /students` returns "Students List"
+
+**Other files:** `Get.js`, `GetAll.js`, `Post.js`, `Put.js`, `Delete.js` (CRUD), `Authentication.js`, `loggin.js`, `Customermiddleware.js`, `CustomerMiddleware2.js` (authentication, logging and middleware).
+
+**How to run:**
+
+```bash
+cd "Module 5"
+npm install
+node server.js
+```
+
+The server runs at `http://localhost:3000`.
+
+**Output:**
+
+Home route (`/`):
+
+![Home route](Module%205/screenshots/1_home.png)
+
+Students route (`/students`):
+
+![Students route](Module%205/screenshots/2_students.png)
+
+> Module 5 is a backend project, so there is no live demo. Run it locally using the steps above.
+
+---
+
+### Module 6 — MongoDB
+
+#### 14. MongoDB CRUD Operations
+
+MongoDB CRUD operations executed in **mongosh** on a `college` database with a `students` collection. All commands are in `Module 6/mongodb_commands.js`.
+
+Covers `insertMany`, `find`, `updateOne`, `updateMany`, `replaceOne`, `deleteOne`, `deleteMany`, and the update operators `$set`, `$unset`, `$push` and `$pull`.
+
+**Output:**
+
+Insert and find:
+
+![Insert and find](Module%206/screenshots/1_insert_find.png)
+
+Update operations:
+
+![Update](Module%206/screenshots/2_update.png)
+
+Replace and delete:
+
+![Delete](Module%206/screenshots/3_delete.png)
+
+> Module 6 runs in the MongoDB shell, so there is no live demo. The screenshots show the output.
+
+---
+
 ## Technologies Used
 
 - HTML5
@@ -149,6 +212,9 @@ https://danyaramesh1647-lang.github.io/danya_fullstack_task/Module%204/Task5/
 - React Router
 - Vite
 - Context API
+- Node.js
+- Express
+- MongoDB
 - Git
 - GitHub
 - GitHub Pages
@@ -159,7 +225,6 @@ https://danyaramesh1647-lang.github.io/danya_fullstack_task/Module%204/Task5/
 
 ```text
 danya_fullstack_task/
-
 │
 ├── Module 1/
 │   └── SDLC/
@@ -168,26 +233,35 @@ danya_fullstack_task/
 ├── Module 2/
 │   ├── Calendar/
 │   │   └── calendar.html
-│   │
 │   ├── Calculator/
 │   │   └── calculator.html
-│   │
 │   ├── Login Page/
 │   │   └── login.html
-│   │
 │   └── Registration Page/
 │       └── registration.html
 │
 ├── Module 3/
 │   ├── Event Management System/
 │   │   └── event_management.html
-│   │
 │   └── Student Application Form/
 │       └── student_registration.html
 │
-└── Module 4/
-    ├── Task1/
-    ├── Task2/
-    ├── Task3/
-    ├── Task4/
-    └── Task5/
+├── Module 4/
+│   ├── Task1/
+│   ├── Task2/
+│   ├── Task3/
+│   ├── Task4/
+│   └── Task5/
+│
+├── Module 5/
+│   ├── server.js
+│   ├── Get.js, GetAll.js, Post.js, Put.js, Delete.js
+│   ├── Authentication.js, loggin.js
+│   ├── Customermiddleware.js, CustomerMiddleware2.js
+│   ├── package.json
+│   └── screenshots/
+│
+└── Module 6/
+    ├── mongodb_commands.js
+    └── screenshots/
+```
